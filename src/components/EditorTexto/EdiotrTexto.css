@@ -1,0 +1,25 @@
+
+.texto-editavel {
+  background: transparent;
+  border: 2px dashed var(--primary, #2563eb); 
+  border-radius: var(--radius, 6px);
+  padding: 6px 10px;
+  transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+  cursor: text;
+  width: 100%;
+  font-size: 1rem;
+  color: var(--foreground, #000);
+  font-family: var(--font-sans, sans-serif);
+}
+
+.texto-editavel:hover,
+.texto-editavel:focus {
+  border-color: var(--primary, #2563eb);
+  outline: none;
+}
+
+.texto-editavel.multiline {
+  resize: none;
+  min-height: 100px;
+  line-height: 1.5;
+}
