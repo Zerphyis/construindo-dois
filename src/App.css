@@ -1,38 +1,117 @@
-.App {
+
+:root {
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.2 0.02 260);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.2 0.02 260);
+  --primary: oklch(0.72 0.12 35);
+  --secondary: oklch(0.94 0.03 75);
+  --accent: oklch(0.38 0.08 175);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.92 0.01 75);
+  --input: oklch(0.92 0.01 75);
+  --ring: oklch(0.72 0.12 35);
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --radius: 0.625rem;
+
+  --font-sans: "Inter", sans-serif;
+}
+
+body.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.145 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.985 0 0);
+  --secondary: oklch(0.269 0 0);
+  --accent: oklch(0.269 0 0);
+  --destructive: oklch(0.396 0.141 25.723);
+  --border: oklch(0.269 0 0);
+  --input: oklch(0.269 0 0);
+  --ring: oklch(0.439 0 0);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font-sans);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+header {
+  background-color: var(--primary);
+  color: var(--primary-foreground, #fff);
+  padding: 1rem 2rem;
+}
+
+header nav a {
+  color: var(--primary-foreground, #fff);
+  text-decoration: none;
+  margin-right: 1rem;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+section {
+  padding: 2rem;
+}
+
+.card {
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border-radius: var(--radius);
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid var(--border);
+}
+
+footer {
   text-align: center;
+  padding: 1rem;
+  background-color: var(--secondary);
+  color: var(--secondary-foreground, #fff);
+  margin-top: 2rem;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+button {
+  background-color: var(--accent);
+  color: var(--accent-foreground, #fff);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+button:hover {
+  background-color: var(--primary);
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+input, textarea {
+  border: 1px solid var(--input);
+  border-radius: var(--radius);
+  padding: 0.5rem;
+  background-color: var(--background);
+  color: var(--foreground);
 }
 
-.App-link {
-  color: #61dafb;
+body.dark header {
+  background-color: var(--primary);
+  color: var(--primary-foreground, #fff);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+body.dark footer {
+  background-color: var(--secondary);
+  color: var(--secondary-foreground, #fff);
 }
