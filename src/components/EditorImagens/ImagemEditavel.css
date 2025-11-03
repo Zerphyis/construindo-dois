@@ -1,0 +1,44 @@
+
+.imagem-editavel {
+  position: relative;
+  display: inline-block;
+}
+
+.imagem-editavel.editavel {
+  cursor: pointer;
+}
+
+.imagem {
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  transition: opacity 0.3s ease;
+  border-radius: var(--radius, 6px);
+}
+
+.imagem.com-hover {
+  opacity: 0.7;
+}
+
+.sobreposicao {
+  position: absolute;
+  inset: 0; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icone-upload {
+  background-color: var(--accent, #2563eb); 
+  color: var(--accent-foreground, #ffffff);
+  border-radius: 50%;
+  padding: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.input-arquivo {
+  display: none;
+}
